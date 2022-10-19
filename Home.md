@@ -1,1 +1,1 @@
-Welcome to the LinearAlgebra_IHW-1_oct_2022 wiki!
+Здесь описаны возможности классов из данного проекта. Более подробные описания функций можно найти в комментариях [в source-файлах проекта](https://github.com/ivanz851/LinearAlgebra_IHW-1_oct_2022/tree/master/ClionProject).
