@@ -2,4 +2,4 @@
 
 
 TODO:
-Сделать template у класса Rational, чтобы числитель и знаментель могли иметь произвольный тип (например, BigInt). 
+Сделать template у класса Rational, чтобы числитель и знаментель могли иметь произвольный тип (например, [BigInt](https://github.com/ivanz851/LinearAlgebra_IHW-1_oct_2022/wiki/Class-BigInt)). 
