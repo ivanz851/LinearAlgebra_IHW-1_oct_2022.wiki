@@ -1,0 +1,1 @@
+Класс, реализующий математический вектор. Наследуется от [класса Matrix](https://github.com/ivanz851/LinearAlgebra_IHW-1_oct_2022/wiki/Class-Matrix).
